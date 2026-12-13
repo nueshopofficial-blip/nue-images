@@ -1,0 +1,13 @@
+{
+ "week_start": "2026-12-15",
+ "week_end": "2026-12-21",
+ "csv": "pins_sb_20261215_20261221.csv",
+ "csv_url": null,
+ "rows": 0,
+ "state": "STOPPED",
+ "state_label": "止まった",
+ "reason": "途中でエラー：CalledProcessError: Command '['git', '-C', '/root/nue-images', 'commit', '-q', '-m', 'NUE Pinterest: 週次ピン 2026-12-15〜2026-12-21 全枠予約済み（状態のみ）']' returned non-zero exit status 128.",
+ "csv_pushed": false,
+ "url_checked": false,
+ "generated_at": "2026-12-13T20:00:16+09:00"
+}
