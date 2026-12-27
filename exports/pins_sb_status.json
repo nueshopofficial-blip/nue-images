@@ -1,13 +1,13 @@
 {
- "week_start": "2026-12-22",
- "week_end": "2026-12-28",
- "csv": "pins_sb_20261222_20261228.csv",
- "csv_url": "https://raw.githubusercontent.com/nueshopofficial-blip/nue-images/main/exports/pins_sb_20261222_20261228.csv",
- "rows": 28,
+ "week_start": "2026-12-29",
+ "week_end": "2027-01-04",
+ "csv": "pins_sb_20261229_20270104.csv",
+ "csv_url": "https://raw.githubusercontent.com/nueshopofficial-blip/nue-images/main/exports/pins_sb_20261229_20270104.csv",
+ "rows": 24,
  "state": "OK",
  "state_label": "OK",
  "reason": null,
  "csv_pushed": true,
  "url_checked": true,
- "generated_at": "2026-12-21T14:50:46+09:00"
+ "generated_at": "2026-12-27T20:00:34+09:00"
 }
